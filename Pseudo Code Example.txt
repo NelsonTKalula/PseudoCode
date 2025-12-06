@@ -1,0 +1,15 @@
+Pseudo Code Example
+
+when was last shower > 4
+do you sweat a lot | yes
+did you work out recently | yes
+
+if the user has not showered for more than 4 days
+	tell the user "you need to shower" 
+
+If the user sweats a lot 
+	tell the user "you really need to shower"
+
+If the user has recently worked out
+	tell the user "please go shower after your workouts!"
+
